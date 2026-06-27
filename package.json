@@ -1,0 +1,24 @@
+{
+  "name": "semana-9",
+  "version": "1.0.0",
+  "description": "Programadores para la Paz, es una iniciativa educativa que busca formar desarrolladores comprometidos con el bienestar social y la construcción de comunidades más justas y sostenibles.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antony617/semana-9.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/antony617/semana-9/issues"
+  },
+  "homepage": "https://github.com/antony617/semana-9#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

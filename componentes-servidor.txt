@@ -1,0 +1,15 @@
+
+1. Sistema operativo: Administra los recursos del servidor y permite ejecutar aplicaciones, gestionar 
+archivos y controlar la comunicación entre hardware y software.
+
+2. Node.js: Plataforma que permite ejecutar código JavaScript en el servidor, ideal para crear aplicaciones 
+web rápidas y escalables.
+
+3. Aplicación server.js: Archivo principal que contiene la lógica del servidor; define cómo se manejan 
+las solicitudes y respuestas de los usuarios.
+
+4. Puerto: Punto de conexión que permite la comunicación entre el servidor y los clientes; cada servicio 
+usa un puerto específico.
+
+5. Logs: Registros donde se guarda la actividad del sistema y los errores; sirven para monitorear el 
+rendimiento y detectar problemas.

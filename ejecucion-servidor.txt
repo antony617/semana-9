@@ -1,0 +1,26 @@
+1. Qué ocurre cuando ejecutas node server.js.
+
+Respuesta: lo que ocurre es que Node.js toma el archivo server.js y comienza a 
+interpretarlo línea por línea. Si dentro de ese archivo está definido un servidor, 
+el programa se inicializa y se queda en ejecución, esperando solicitudes en el puerto 
+que hayas configurado. Desde ese momento, tu aplicación queda activa y lista para responder 
+a los usuarios que accedan mediante un navegador. Este comando pone en marcha tu servidor y 
+lo mantiene funcionando hasta que lo detengas manualmente.
+
+2. Qué mensaje aparece en la terminal.
+
+Respuesta: Servidor ejecutándose en puerto 3000, este es el mensaje que aparece en la terminal
+cuando ponemos node server.js y esta funcionando correctamente todo.
+
+3. Qué sucede cuando visitas la ruta /estado.
+
+Respuesta: cuando tenemos activo el servidor aparece esto:
+
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
+
+indicandonos que todo esta funcionando correctamente y aparece asi en forma de texto:
+
+{"estado":"Servidor funcionando","servicio":"API comunitaria"}

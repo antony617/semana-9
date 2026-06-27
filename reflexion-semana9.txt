@@ -1,0 +1,11 @@
+1. ¿Por qué es importante que las plataformas tecnológicas que usan las comunidades funcionen de manera estable 
+y segura en un servidor?
+
+Respuesta: La estabilidad y seguridad de las plataformas tecnológicas son esenciales para que las comunidades 
+digitales funcionen correctamente. Cuando un servidor opera de manera estable, garantiza que los usuarios puedan 
+acceder sin interrupciones y participar activamente en los procesos compartidos. La seguridad, por su parte, 
+protege la información y evita que personas no autorizadas alteren o roben datos. En entornos participativos, 
+donde se intercambian ideas y recursos, mantener la confianza es vital, y eso solo se logra con sistemas seguros 
+y confiables. Una plataforma protegida fomenta la colaboración, la transparencia y el crecimiento de la comunidad. 
+En resumen, la estabilidad y la seguridad digital son la base para que las tecnologías sirvan realmente al propósito 
+de conectar y fortalecer a las personas.
